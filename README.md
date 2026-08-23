@@ -15,7 +15,9 @@ extraction, model training, and model evaluation.
 
 ## Dataset
 
-The dataset contains 48,076 tweets labelled into three classes.
+The dataset was obtained from kaggle and it contains 48,076 tweets labelled into three classes.
+[View Dataset on Kaggle](https://www.kaggle.com/datasets/edwardombui/hatespeech-kenya)
+
 
 ## Tools and packages Used
 
