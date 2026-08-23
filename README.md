@@ -1,4 +1,5 @@
 # Hate Speech Classification Using Machine Learning
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dorothy254/hate-speech-classifier/blob/main/Hate_Speech_Classification.ipynb)
 
 ## Project Overview
 
